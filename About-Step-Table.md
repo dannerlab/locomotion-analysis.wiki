@@ -1,4 +1,4 @@
-It is a csv
+It is a csv; 
 column names use a hyphen to separate words and are lower case
 
 Columns it should contain: 
