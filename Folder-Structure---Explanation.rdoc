@@ -1,5 +1,7 @@
-.
-└── locomotion-analysis/
+Basic File Structure:
+
+
+  └── locomotion-analysis/
     ├── Sample_data/
     │   ├── V3Off_Levelwalk/
     │   │   ├── phase [file containing swing and stance times]
