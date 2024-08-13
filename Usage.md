@@ -4,7 +4,8 @@ Pre-requisites:
 
 Steps
 1) run batch_convert.py 
-     - input which directories you want processed
+    - input which directories you want processed
+    - creates h5 sub directories
 2) run raw_data_assembly.py on each group
     - input directory containing h5 files
     - input directory containing csv files (phase files)
