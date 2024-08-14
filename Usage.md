@@ -15,4 +15,5 @@ Steps
         - stance duration
         - swing duration
 3) run desired statistics:
-    - still in progress
+    - get_x_stats.py
+    - 
