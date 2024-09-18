@@ -3,6 +3,13 @@ Basic File Structure:
 
   └── locomotion-analysis/
     ├── Sample_data/
+    │   ├──Group_Results/
+    │   │   ├── animal_ANOVA_results.csv
+    │   │   ├── animal_non_normal_stats.csv
+    │   │   ├── animal_normal_stats.csv
+    │   │   ├── ANOVA_results.csv
+    │   │   ├── non_normal_stats.csv
+    │   │   ├── normal_stats.csv
     │   ├── V3Off_Levelwalk/
     │   │   ├── phase [files containing swing and stance times]
     │   │   ├── smr [original data split into one trial per file]
