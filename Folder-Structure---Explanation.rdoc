@@ -19,7 +19,8 @@ Basic File Structure:
     │   ├── naming.yaml [used by convert_to_h5.py for channel names]
     │   ├── run_everything.py [generates step table & runs statistical analysis]
     │   ├── segmental_calc.py [generates segmental angles]
-    │   ├── stepwise_data_calc.py [input directories for analysis, generates meta-table]
+    │   ├── step_table_initialize.py [generates step table, uses stepwise_data_calc.py functions]
+    │   ├── stepwise_data_calc.py [has functions that are called by step_table_initialize.py]
     │   ├── useful_imports.py [functions imported by multiple scripts]
     │   ├── visualize_ankle_angle.py [currently just a graphing function]
     ├── animal_avg_&_stdv.csv
