@@ -14,10 +14,12 @@ Basic File Structure:
     │   │   ├── phase [files containing swing and stance times]
     │   │   ├── smr [original data split into one trial per file]
     │   │   └── h5 [files used for cycle information]
-    │   └── WT_Levelwalk/
-    │       ├── phase
-    │       ├── smr
-    │       └── h5
+    │   ├── WT_Levelwalk/
+    │   │   ├──phase
+    │   │   ├── smr
+    │   │   └── h5
+    │   ├──animal_avg_&_stdv.csv
+    │   └──step_table.csv
     ├── Scripts/
     │   ├── animal_avgs.py [computes animal level avgs & stdv]
     │   ├── batch_convert.py [all files in a directory converted from smr to h5]
@@ -30,9 +32,6 @@ Basic File Structure:
     │   ├── stepwise_data_calc.py [has functions that are called by step_table_initialize.py]
     │   ├── useful_imports.py [functions imported by multiple scripts]
     │   ├── visualize_ankle_angle.py [currently just a graphing function]
-    ├── animal_avg_&_stdv.csv
-    ├── ANOVA_results.csv
-    ├── step_table.csv
     ├── License
     └── Readme.md
 
