@@ -1,8 +1,12 @@
 Pre-requisites: 
 - obtain smr files, 1 file per trial (h5 work, can skip step 1 if you have these)
 - obtain csv files with swing & stance times (sometimes these are referred to as phase files)
+- set up directory structure with the trial data 
 
-Steps
+Steps:
+- in virtual environment, run 'run_everything.py'
+
+Explanation of run_everything.py: 
 1) run batch_convert.py 
     - input which directories you want processed
     - creates h5 sub directories
@@ -15,5 +19,5 @@ Steps
         - stance duration
         - swing duration
 3) run desired statistics:
-    - get_x_stats.py
-    - 
+    - animal_avgs.py
+    - group_comparison.py
