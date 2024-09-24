@@ -4,13 +4,14 @@ Pre-requisites:
 - set up directory structure with the trial data 
 
 Steps:
-- in virtual environment, run 'run_everything.py'
-
-Explanation of run_everything.py: 
-1) run batch_convert.py 
+- convert smr to h5 with batch_convert.py
     - input which directories you want processed
     - creates h5 sub directories
-2) run step_table_initialize.py on each group
+- in locoproc environment, use locoproc repository to correct knee angle based on tibia & femur lengths
+- in virtual environment for locomotion-analysis, run 'run_everything.py'
+
+Explanation of run_everything.py: 
+1) run step_table_initialize.py on each group
     - input directory containing h5 files
     - input directory containing csv files (phase files)
     - see "About step_table"
@@ -18,6 +19,8 @@ Explanation of run_everything.py:
         - step duration
         - stance duration
         - swing duration
-3) run desired statistics:
-    - animal_avgs.py
-    - group_comparison.py
+2) animal_avgs
+    - calculates avg stats for each trial
+3) group_comparison
+    - calculate stats on the avgs 
+    - calculate stats ANOVA
