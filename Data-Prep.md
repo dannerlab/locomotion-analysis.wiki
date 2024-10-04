@@ -1,0 +1,12 @@
+Before run_everything is useful: 
+
+1) get smr files
+2) batch convert smr to h5. This will generate a folder called h5_raw. It will also generate phase files
+3) move phase files to their own directory by hand. That directory should be named phase. 
+4) Sanity Check: Look at the phase files + fix the knee joints in locoproc. Save in dir called h5_knee_fixed (easiest is just to rename h5_raw to h5_knee_fixed; OTHERWISE re-running batch-convert erases your knee joint corrections). 
+- advised to use separate virtual environment for locoproc
+- swing is red, stance is green. Otherwise, should fix in excel/sheets/libreoffice calc
+- MUST be 'swing' followed by 'stance' column, should delete first swing stance if needed so that times align
+- MUST be swing time followed by stance time also
+
+It is likely worth writing something to test that the phase file format is fixed & that auto-corrects deleting the first stance time if needed. 
