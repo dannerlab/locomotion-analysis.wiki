@@ -1,0 +1,1 @@
+v3mouse3 is the conda env I am using on my Windows laptop, it runs locoproc & also runs locomotion-analysis. 
