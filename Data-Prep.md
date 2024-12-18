@@ -14,7 +14,8 @@ Before run_everything is useful:
 - swing is red, stance is green. Otherwise, should fix in excel/sheets/libreoffice calc
      - recommend LibreOffice spreadsheet application, Excel is bad for this
      - MUST be 'swing' followed by 'stance' column, should delete first swing stance if needed so that times align
-     - MUST be swing time followed by stance time also
-- smr & h5_knee_fixed should both be uploaded to GitHub
+          - This set up is required for locoproc to read it
+     - MUST be swing time followed by stance time also 
+          - NOTE: This will feel 'backwards', but it is REQUIRED for locomotion-analysis
 
 It is likely worth writing something to test that the phase file format is fixed & that auto-corrects deleting the first stance time if needed. 
